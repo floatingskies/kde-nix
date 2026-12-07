@@ -51,6 +51,8 @@
   };
   console.useXkbConfig = true;
 
+  programs.firefox.enable = true;
+
   # Jogos: Steam, gamemode e HUD do mangohud
   programs.steam.enable = true;
   programs.gamemode.enable = true;
