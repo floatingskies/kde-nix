@@ -51,6 +51,12 @@
   };
   console.useXkbConfig = true;
 
+  # Jogos: Steam, gamemode e HUD do mangohud
+  programs.steam.enable = true;
+  programs.gamemode.enable = true;
+  hardware.steam-hardware.enable = true;
+  hardware.graphics.enable32Bit = true;
+
   # Execução de AppImages e binários dinâmicos (ld)
   programs.appimage = {
     enable = true;
@@ -58,9 +64,28 @@
   };
   programs.nix-ld.enable = true;
 
-  # Pacotes do sistema (incluindo VS Code)
+  # Programas de sistema
   environment.systemPackages = with pkgs; [
+    android-tools
+    audacity
+    ffmpeg
+    gimp
+    inkscape
+    jdk17
+    mangohud
+    mpv
+    nodejs
+    obs-studio
+    retroarch
+    sqlite
+    unzip
+    uv
+    vim
     vscode
+    watchman
+    wget
+    yt-dlp
+    zip
   ];
 
   # Back up existing dotfiles instead of failing the first activation
