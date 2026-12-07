@@ -1,4 +1,4 @@
-# Wiring shared by NixOS and nix-darwin.
+# Nix settings, the per-host user option and Home Manager wiring.
 {
   config,
   lib,

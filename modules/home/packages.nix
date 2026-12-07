@@ -1,5 +1,4 @@
 {
-  lib,
   pkgs,
   ...
 }:
@@ -27,27 +26,23 @@
     };
   };
 
-  home.packages =
-    with pkgs;
-    [
-      (if pkgs.stdenv.hostPlatform.isDarwin then anki-bin else anki)
-      awscli2
-      brave
-      dig
-      fd
-      gh
-      go
-      jq
-      nh
-      openconnect
-      opentofu
-      pipenv
-      podman-compose
-      python3
-      ripgrep
-    ]
-    ++ lib.optionals pkgs.stdenv.hostPlatform.isLinux [
-      gnumake
-      wl-clipboard
-    ];
+  home.packages = with pkgs; [
+    anki
+    awscli2
+    brave
+    dig
+    fd
+    gh
+    gnumake
+    go
+    jq
+    nh
+    openconnect
+    opentofu
+    pipenv
+    podman-compose
+    python3
+    ripgrep
+    wl-clipboard
+  ];
 }

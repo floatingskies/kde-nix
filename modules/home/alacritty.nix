@@ -1,12 +1,10 @@
 {
   config,
-  lib,
   pkgs,
   ...
 }:
 let
   promptNewline = ''\u001b\u000d'';
-  unitSeparator = ''\u001f'';
 in
 {
   home.packages = [ pkgs.nerd-fonts.meslo-lg ];
@@ -61,7 +59,7 @@ in
       };
 
       window = {
-        decorations = if pkgs.stdenv.hostPlatform.isDarwin then "buttonless" else "none";
+        decorations = "none";
         dynamic_padding = true;
         padding = {
           x = 2;
@@ -76,24 +74,10 @@ in
           mode = "~Vi|~Search";
           chars = promptNewline;
         }
-      ]
-      ++ lib.optionals pkgs.stdenv.hostPlatform.isDarwin [
-        {
-          key = "Enter";
-          mods = "Command";
-          mode = "~Vi|~Search";
-          chars = promptNewline;
-        }
-        {
-          key = "/";
-          mods = "Control";
-          mode = "~Vi|~Search";
-          chars = unitSeparator;
-        }
       ];
 
       font = {
-        size = if pkgs.stdenv.hostPlatform.isDarwin then 15 else 12;
+        size = 12;
         normal.family = "MesloLGS Nerd Font Mono";
       };
 
