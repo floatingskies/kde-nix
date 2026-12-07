@@ -5,15 +5,10 @@
       enable = true;
       settings = {
         user = {
-          name = "Alexander Nabokikh";
-          email = "alexander.nabokikh@olx.pl";
+          name = "Arik C. Novais";
+          email = "arielcloss@gmail.com";
         };
         pull.rebase = true;
-      };
-      signing = {
-        key = "C5810093";
-        format = "openpgp";
-        signByDefault = true;
       };
     };
 
