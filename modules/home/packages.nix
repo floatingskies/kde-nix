@@ -35,6 +35,7 @@
       brave
       dig
       fd
+      gh
       go
       jq
       nh
